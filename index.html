@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat Widget — Dev Demo</title>
+  <style>
+    body { margin: 0; background: #f8fafc; font-family: Inter, sans-serif; }
+    .hero { max-width: 600px; margin: 80px auto; padding: 0 24px; }
+    h1 { font-size: 2rem; color: #0f172a; }
+    p  { color: #475569; line-height: 1.6; }
+    code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Chat Widget Demo</h1>
+    <p>The floating chat widget should appear in the <strong>bottom-right corner</strong>.</p>
+    <p>
+      Set your <code>VITE_PUBLIC_TOKEN</code> in <code>.env.local</code> to test
+      against a real backend. By default it points to <code>http://localhost:8000</code>.
+    </p>
+  </div>
+  <div id="root"></div>
+  <script type="module" src="/src/demo.jsx"></script>
+</body>
+</html>
